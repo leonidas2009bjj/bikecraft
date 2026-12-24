@@ -258,7 +258,7 @@ input:hover {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 20px;
-  margin-top: 290px;
+  /* margin-top: 290px; */
 }
 @media (max-width: 800px) {
   .footer {
