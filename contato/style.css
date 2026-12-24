@@ -74,7 +74,6 @@ body {
   background: #121212;
   height: 300px;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
-  margin-bottom: 300px;
 }
 @media (max-width: 800px) {
   .form {
@@ -89,14 +88,12 @@ body {
   box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
   margin-right: 40px;
 }
-@media (max-width: 800px) {
+@media (max-width: 900px) {
   .formula {
     grid-template-columns: 1fr;
   }
   .form {
     background: #121212;
-    height: 300px;
-    /* margin-bottom: 850px; */
     margin: 0px;
   }
 }
@@ -260,10 +257,14 @@ input:hover {
   padding: 40px;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  /* align-items: center; */
   gap: 20px;
+  margin-top: 290px;
 }
-
+@media (max-width: 800px) {
+  .footer {
+    margin-top: 790px;
+  }
+}
 .footer h6 {
   font-size: 1.4rem;
   margin-bottom: 10px;
@@ -279,9 +280,167 @@ h3 {
 }
 .footer img {
   grid-column: 1/-1;
-  /* background-color: #3a0061; */
 }
 .flex1 {
   display: flex;
   gap: 20px;
+}
+
+/* RESPONSIVO */
+
+/* Tablets */
+@media (max-width: 900px) {
+  header {
+    padding: 10px 20px;
+    align-items: center;
+  }
+
+  header img {
+    margin-left: 0;
+  }
+
+  .formula {
+    grid-template-columns: 1fr;
+    margin: 0 20px;
+  }
+
+  .form {
+    height: auto;
+    padding-bottom: 30px;
+  }
+
+  .fomula1 {
+    padding: 30px;
+    border-radius: 5px 5px 0 0;
+  }
+
+  .fomula2 {
+    padding: 30px;
+  }
+
+  .mapa {
+    margin: 40px 30px;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer {
+    margin-top: 40px;
+  }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+  header {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  header img {
+    margin: 0;
+  }
+
+  .menu {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 10px 0;
+    font-size: 1rem;
+  }
+
+  .menu a {
+    padding: 8px;
+  }
+
+  .titulo {
+    font-size: 2rem;
+    margin-left: 20px;
+  }
+
+  .bikes h4 {
+    margin-left: 20px;
+    font-size: 1.1rem;
+  }
+
+  .formula {
+    margin: 0;
+  }
+
+  .fomula1 {
+    padding: 25px 20px;
+  }
+
+  .fomula2 {
+    padding: 25px 20px;
+    height: auto;
+  }
+
+  .add {
+    flex-direction: column;
+    gap: 0;
+    margin-top: 10px;
+  }
+
+  .add > div {
+    width: 100%;
+  }
+
+  input,
+  .email input,
+  textarea {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  textarea {
+    max-width: 100%;
+  }
+
+  .btn {
+    display: inline-block;
+    font-size: 0.85rem;
+  }
+
+  .mapa {
+    grid-template-columns: 1fr;
+    margin: 30px 20px;
+  }
+
+  .color {
+    padding: 20px;
+  }
+
+  .color h2 {
+    font-size: 1.5rem;
+  }
+
+  .grids {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer {
+    grid-template-columns: 1fr;
+    margin-top: 40px;
+    padding: 30px 20px;
+  }
+
+  .footer img {
+    grid-column: 1;
+  }
+
+  .footer h3 {
+    grid-column: 1;
+    font-size: 1rem;
+  }
+}
+
+/* Evita que os campos ultrapassem os containers */
+input,
+textarea {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Altura natural do formulário */
+.form {
+  height: auto;
 }

@@ -35,29 +35,25 @@
 .form {
   background: #121212;
   /* height: 300px; */
-  margin-bottom: 300px;
+  margin-bottom: 120px;
 }
-@media (max-width: 800px) {
-  .form {
-    height: 100%;
-  }
-}
+
 .formula {
   display: grid;
   grid-template-columns: 3fr 4fr;
   justify-content: center;
-  margin-left: 40px;
+  /* margin-left: 40px; */
   box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
-  margin-right: 40px;
+  /* margin-right: 40px; */
 }
-@media (max-width: 800px) {
+@media (max-width: 1000px) {
   .formula {
     grid-template-columns: 1fr;
   }
+
   .form {
-    background: #121212;
-    height: 300px;
-    /* margin-bottom: 850px; */
+    background: linear-gradient(#000 600px, #fff 0px);
+
     margin: 0px;
   }
 }
@@ -68,14 +64,15 @@
   border-radius: 5px 0px 0px 5px;
 }
 .fomula1 h3 {
-  margin-bottom: 30px;
+  /* margin-bottom: 30px; */
   margin-top: 30px;
   font-size: 1.5rem;
   color: white;
 }
 .fomula2 {
-  background: #fff;
-  padding-left: 100px;
+  background: #fff url(../imagens/bottom-left.svg) no-repeat bottom 40px right
+    40px;
+  padding-left: 50px;
   /* display: flex; */
 }
 
@@ -132,9 +129,12 @@ input {
 }
 @media (max-width: 800px) {
   .fomula2 {
-    height: 540px;
+    /* height: 540px; */
     margin: 0px;
-    padding-left: 10px;
+    /* padding-left: 10px; */
+  }
+  input {
+    font-size: 1rem;
   }
 }
 .email input {
